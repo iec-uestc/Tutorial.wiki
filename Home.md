@@ -14,6 +14,7 @@
 
 相关工具请参见 [资源栈](https://github.com/iec-uestc/Tutorial/wiki/Resources)。
 
++ [UI 交互设计](https://github.com/iec-uestc/Tutorial/wiki/UI)
 + [Web 前端应用](https://github.com/iec-uestc/Tutorial/wiki/Front-End)
 + [服务器后台应用](https://github.com/iec-uestc/Tutorial/wiki/Server)
 + [.NET 桌面应用](https://github.com/iec-uestc/Tutorial/wiki/DotNet-DeskTop)

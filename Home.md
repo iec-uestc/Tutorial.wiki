@@ -12,13 +12,15 @@
 工具栈
 =========
 
+提供一些常用的工具的官网，方便了解。
+
 ##操作系统
 
 + [Ubuntu](http://www.ubuntu.org.cn/desktop)
 + [LinuxMint](http://www.linuxmint.com/)
 
 
-##基本内容
+##基本环境
 
 + [Git](http://git-scm.com/)
 + [GitHub](https://github.com/)

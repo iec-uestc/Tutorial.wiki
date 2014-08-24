@@ -8,6 +8,7 @@
 + [学会提问](http://item.jd.com/11141838.html)
 + [你以为你以为的就是你以为的吗](http://item.jd.com/10926605.html)
 + [程序员的思维训练](http://item.jd.com/10380555.html)
+
 ------
 
 ##知识类

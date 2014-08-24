@@ -14,6 +14,8 @@
 
 相关工具请参见 [资源栈](https://github.com/iec-uestc/Tutorial/wiki/Resources)。
 
++ [iOS 移动应用](https://github.com/iec-uestc/Tutorial/wiki/iOS)
++ [Android 移动应用](https://github.com/iec-uestc/Tutorial/wiki/Android)
 + [UI 交互设计](https://github.com/iec-uestc/Tutorial/wiki/UI)
 + [Web 前端应用](https://github.com/iec-uestc/Tutorial/wiki/Front-End)
 + [Python 服务器应用](https://github.com/iec-uestc/Tutorial/wiki/Python)

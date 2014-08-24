@@ -16,10 +16,12 @@
 
 + [UI 交互设计](https://github.com/iec-uestc/Tutorial/wiki/UI)
 + [Web 前端应用](https://github.com/iec-uestc/Tutorial/wiki/Front-End)
-+ [服务器后台应用](https://github.com/iec-uestc/Tutorial/wiki/Server)
++ [Python 服务器应用](https://github.com/iec-uestc/Tutorial/wiki/Server)
++ [Ruby 服务器应用](https://github.com/iec-uestc/Tutorial/wiki/Server)
++ [Java 服务器应用](https://github.com/iec-uestc/Tutorial/wiki/Server)
++ [ASP.NET Web应用](https://github.com/iec-uestc/Tutorial/wiki/ASPDotNet)
 + [.NET 桌面应用](https://github.com/iec-uestc/Tutorial/wiki/DotNet-DeskTop)
 + [.NET Metro应用](https://github.com/iec-uestc/Tutorial/wiki/DotNet-Metro)
-+ [ASP.NET Web应用](https://github.com/iec-uestc/Tutorial/wiki/ASPDotNet)
 
 ------
 

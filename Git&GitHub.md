@@ -11,10 +11,10 @@ Git && GitHub 相关
 ------
 ## 老干部疗养院
 
-+ [陈飞](https://github.com/fahchen)
 + [蔡鹏](https://github.com/yuchengzhixia)
-+ [张建奇](https://github.com/bluedazzle)
++ [陈飞](https://github.com/fahchen)
 + [方志刚](https://github.com/zhigang1992)
++ [张建奇](https://github.com/bluedazzle)
 
 ------
 ##Git 使用教程

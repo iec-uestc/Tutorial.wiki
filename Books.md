@@ -14,6 +14,7 @@
 ##知识类
 
 + [计算机文化](http://item.jd.com/11470688.html)
++ [浪潮之巅](http://item.jd.com/11253183.html)
 
 ------
 

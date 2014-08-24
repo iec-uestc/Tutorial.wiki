@@ -3,11 +3,11 @@ Git && GitHub 相关
 
 ## 成员 GitHub 主页汇总（按拼音顺序）
 
++ [刘坤](https://github.com/moonRider)
 + [吴晟雨](https://github.com/w308346420)
 + [邢闵罡](https://github.com/VikingWarlock)
 + [余泽江](https://github.com/trotyl)
 + [章雨鹏](https://github.com/octoplus)
-+ [刘坤](https://github.com/moonRider)
 
 ------
 ## 老干部疗养院
@@ -49,4 +49,3 @@ https://try.github.io
 学习使用Markdown语法写作：
 
 https://guides.github.com/features/mastering-markdown/
-

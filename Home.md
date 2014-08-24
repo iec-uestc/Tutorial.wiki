@@ -81,8 +81,4 @@
 书籍栈
 ======
 
-##思维类
-
-##知识类
-
-##开发类
+[推荐书目](https://github.com/iec-uestc/Tutorial/wiki/Books)

@@ -6,7 +6,7 @@
 + [Git && GitHub 相关内容](https://github.com/iec-uestc/Tutorial/wiki/Git&GitHub)
 + [Markdown基础](https://github.com/iec-uestc/Tutorial/wiki/Markdown)
 + [博客相关内容](https://github.com/iec-uestc/Tutorial/wiki/Blogs)
-+ [练习用项目](https://github.com/iec-uestc/Tutorial/wiki/Projects)
++ [教学项目](https://github.com/iec-uestc/Tutorial/wiki/Projects)
 
 ------
 

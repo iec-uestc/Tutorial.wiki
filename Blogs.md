@@ -1,32 +1,38 @@
 博客相关
 ======
 
-## 成员博客主页汇总（按拼音顺序）
+### 成员博客主页汇总（按拼音顺序）
 
 + [余泽江](http://trotyl.github.io)
 
-------
-## 老干部疗养院
+
+### 老干部疗养院
 
 + [方志刚](http://zhigang1992.github.io/)
 
-------
-#博客平台搭建
 
-##GitHub.io 使用教程
+## 博客平台搭建
 
-### Jekyll
+### [github.io](https://pages.github.com/) 使用教程
 
-> 待写。
+主要框架：
 
-### Hexo
+#### Jekyll
 
-> 待写。
+> 官方网站： http://jekyllrb.com/
 
-## WordPress
+#### Hexo
 
-> 待写。
+> 官方网站： http://hexo.io/
 
-## 博客网站推荐
 
-> 待写。
+### [WordPress](http://cn.wordpress.org/) 使用教程
+
+> 官方网站： http://cn.wordpress.org/
+
+### 博客网站推荐
+
++ [博客园 CnBlogs](http://www.cnblogs.com/)
++ [CSDN](http://blog.csdn.net/)
++ [51CTO](http://blog.51cto.com/)
+

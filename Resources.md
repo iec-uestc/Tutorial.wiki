@@ -65,3 +65,10 @@
 + [Ruby on Rails](http://rubyonrails.org/)
 + [Rails Installer](http://railsinstaller.org/)
 + [Django](https://www.djangoproject.com/)
+
+### 在线用平台
+
++ [NotePad](http://notepad.cc/)
++ [Trello](https://trello.com/)
++ [二维码生成](http://cli.im/text)
++ [长微博工具](http://new.cwbgj.com/)

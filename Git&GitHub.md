@@ -26,6 +26,12 @@ http://rogerdudler.github.io/git-guide/index.zh.html
 
 http://ihower.tw/blog/archives/5140
 
+### GitHub 客户端（自带 Git 客户端）
+
+Windows: https://windows.github.com/
+
+Mac: https://mac.github.com/
+
 ### 学习资源
 
 Github提供的Git设置指南：

@@ -15,3 +15,10 @@ https://guides.github.com/features/mastering-markdown/
 + [StackOverFlow](http://stackoverflow.com/) 中的提问和回答。
 + 一些技术类博客的编辑器语言（比如 [CnBlogs](http://www.cnblogs.com/)）。
 + 网站的 __页面内容__ 或 __页面模板__ ，比如 [Jekyll](http://jekyllrb.com/) 。
+
+### README.md 的写作格式指导
+
+> 提供自陈飞学长（编者注）
+
++ https://github.com/infochimps-labs/style_guide/blob/master/style-guide-for-readme-files.md
++ http://stackoverflow.com/questions/2304863/how-to-write-a-good-readme

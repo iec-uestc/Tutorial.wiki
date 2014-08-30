@@ -13,5 +13,6 @@
 + [武器进化](https://github.com/iec-uestc/Tutorial/tree/master/Projects/Weapon-Evolution)
 
 ### python 篇
-+ [python快速入门](https://www.nowamagic.net/academy/category/13)
++ [网络爬虫](http://blog.csdn.net/column/details/why-bug.html)
++ [微信公众平台](http://my.oschina.net/yangyanxing/blog/159215)
 

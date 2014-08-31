@@ -29,6 +29,9 @@
 + [.NET Metro开发](https://github.com/iec-uestc/Tutorial/wiki/DotNet-Metro)
 
 ------
+资料
+------
++ [python web编程快速入门](www.nowamagic.net/academy/category/13)
 
 读书会
 ======

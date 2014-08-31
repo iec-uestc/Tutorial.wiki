@@ -32,7 +32,7 @@
 ------
 资料
 ------
-+ [python web编程快速入门](www.nowamagic.net/academy/category/13)
++ [python web编程快速入门](https://www.nowamagic.net/academy/category/13)
 
 读书会
 ======

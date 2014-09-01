@@ -14,6 +14,6 @@
 
 ### python 篇
 + [网络爬虫](http://blog.csdn.net/column/details/why-bug.html)
-+ [微信公众平台](http://my.oschina.net/yangyanxing/blog/159215)
++ [微信公众平台(基于web.py)](http://my.oschina.net/yangyanxing/blog/159215)
 + [基于socket的聊天室](http://www.oschina.net/code/snippet_1387924_25928)
 

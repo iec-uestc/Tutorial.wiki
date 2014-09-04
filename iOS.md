@@ -1,0 +1,1 @@
+* API pattern: https://github.com/interagent/http-api-design

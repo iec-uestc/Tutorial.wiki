@@ -33,6 +33,7 @@
 资料
 ------
 + [python web编程快速入门](http://www.nowamagic.net/academy/category/13)
++ [python + Django + SAE系列教程](http://blog.csdn.net/hemeng1980/article/category/1913767)
 
 读书会
 ======

@@ -8,7 +8,7 @@
 
 ### JavaScript 篇
 
-+ [超市购物](https://github.com/iec-uestc/Tutorial/tree/master/Projects/Pos)
++ [超市购物](https://github.com/iamcoach/pos)
 + [猜数字游戏](https://github.com/iec-uestc/Tutorial/tree/master/Projects/Guess-Game)
 + [武器进化](https://github.com/iec-uestc/Tutorial/tree/master/Projects/Weapon-Evolution)
 

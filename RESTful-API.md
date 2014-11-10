@@ -11,12 +11,12 @@
 
 METHOD | PATH | FUNCTION
 -------|------|---------
-GET|`/order`|获取order列表
-GET|`/order/:id`|获取特定order
-POST|`/order`|新建一个order
-POST|`/order/:id`|更新特定order（整体更新）
-PUT|`/order/:id`|更新特定order（部分更新）
-DELETE|`/order/:id`|删除特定order
+GET|`/order`|获取`order`列表
+GET|`/order/:id`|获取特定`order`
+POST|`/order`|新建一个`order`
+POST|`/order/:id`|更新特定`order`（整体更新）
+PUT|`/order/:id`|更新特定`order`（部分更新）
+DELETE|`/order/:id`|删除特定`order`
 GET|`/account`|获取帐号信息
 POST|`/account`|更新帐号信息
 

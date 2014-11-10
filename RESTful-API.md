@@ -3,7 +3,7 @@
 举个例子，比如有一个物流管理系统：
 
 首先设计URL，因为要同时兼顾网页和API，故API统一用API开头。
-定为 __/api/:area/:id__ 。
+定为 __/api/:controller/:id__ 。
 
 对于其他更复杂的逻辑，可能需要 __/api/:area/:controller/:id__ 。
 

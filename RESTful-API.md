@@ -21,7 +21,12 @@ GET|`/account`|获取帐号信息
 POST|`/account`|更新帐号信息
 
 对于需要选择性的部分，有两种方式：
-`/uncoped_order` 或者 `/order?filter=uncoped`
+
+`/uncoped_order` 
+
+或者 
+
+`/order?filter=uncoped`
 
 对于后台来说，如果使用正则表达式路由，前者在匹配项中取出，后者在request参数中取出，复杂度差别不大。
 对于前端来说，采用后者只需要定义一个方法（Angular等框架）或只需要一个函数（jQuery等库），较为方便。

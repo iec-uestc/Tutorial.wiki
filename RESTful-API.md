@@ -20,12 +20,12 @@
 
 路由设计如下：（`/api/v1`省略）
 
-METHOD | PATH | PARAM | FUNCTION | OPTIMIZE
--------|------|-------|--------|--------
-GET| `/orders[?since=:id]` |   | 获取订单列表（从某个订单开始）| 利用Headers中的If-Modified-Since字段
-GET| `/orders/:id` |   | 获取特定`order` | 获取特定订单信息 | 
-PUT| `/orders/:id` | 订单需更改字段（如订单状态）| 更新特定订单的特定字段（部分更新） | 
-DELETE| `/order/:id` |   | 删除特定订单 | 
+METHOD | PATH | PARAM | FUNCTION
+-------|------|-------|--------
+GET| `/orders[?since=:id]` |   | 获取订单列表（从某个订单开始）
+GET| `/orders/:id` |   | 获取特定订单信息
+PUT| `/orders/:id` | 订单需更改字段（如订单状态）| 更新特定订单的特定字段（部分更新）
+DELETE| `/order/:id` |   | 删除特定订单
 
 ##高级内容
 

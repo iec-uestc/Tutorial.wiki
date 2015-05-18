@@ -1,6 +1,6 @@
 一种API接口的设计风格和理念。
 
-请先把GitHub API的主要部分过一遍，会对API设计有很大帮助（https://developer.github.com/v3/repos/）。
+请先把 [GitHub API](https://developer.github.com/v3/repos/) 的主要部分过一遍，会对API设计有很大帮助。
 
 ##核心理念
 

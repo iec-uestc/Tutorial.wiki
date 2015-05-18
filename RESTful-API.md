@@ -1,5 +1,7 @@
 一种API接口的设计风格和理念。
 
+请先把GitHub API的主要部分过一遍，会对API设计有很大帮助（https://developer.github.com/v3/repos/）。
+
 ##核心理念
 
 一切内容皆为 __资源__（Resource），通过URI（注意，这里是URI，不是URL）定位资源，通过CRUD方法操作资源。
